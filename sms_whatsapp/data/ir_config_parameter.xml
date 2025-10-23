@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+
+    <record id="url_link_evolution_api" model="ir.config_parameter" forcecreate="0">
+        <field name="key">sms_whatsapp.url_evolution_api</field>
+        <field name="value">https://your-evolution-api.com/</field>
+    </record>
+
+</odoo>

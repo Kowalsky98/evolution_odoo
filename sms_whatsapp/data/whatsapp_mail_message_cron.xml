@@ -1,0 +1,15 @@
+<odoo noupdate="1">
+
+    <!-- Scheduler for WhatsApp Error Log (Evolution API)-->
+    <record forcecreate="True" id="ir_cron_whatsapp_mail_message_error_cron" model="ir.cron">
+        <field name="name">WhatsApp Evolution API : Send In Queue Messages</field>
+        <field name="model_id" ref="mail.model_mail_message"/>
+        <field name="state">code</field>
+        <field name="code">model.resend_whatsapp_mail_message()</field>
+        <field eval="True" name="active" />
+        <field name="user_id" ref="base.user_root" />
+        <field name="interval_number">5</field>
+        <field name="interval_type">minutes</field>
+    </record>
+
+</odoo>

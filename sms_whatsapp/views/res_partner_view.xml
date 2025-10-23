@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_partner_form_whatsapp" model="ir.ui.view">
+        <field name="name">res.partner.form.whatsapp</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='sale']" position="inside">
+                <field name="chat_id" readonly="1"/>
+                <field name="whatsapp_type"/>
+            </xpath>
+            <field name="function" position="after">
+                <field name="whatsapp" required="1"/>
+                <field name="whatsapp_verified" invisible="not whatsapp"/>
+            </field>
+            <field name="whatsapp" position="after">
+                <button name="send_whatsapp" string="Send WhatsApp" type="object" icon="fa-whatsapp" 
+                    invisible="not whatsapp"/>
+                <button name="check_whatsapp_number" string="Check WhatsApp" type="object" icon="fa-check" 
+                    invisible="not whatsapp"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_partner_tree_whatsapp" model="ir.ui.view">
+        <field name="name">res.partner.tree.whatsapp</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_tree"/>
+        <field name="arch" type="xml">
+            <field name="phone" position="before">
+                <field name="whatsapp"/>
+                <field name="whatsapp_verified" optional="hide"/>
+            </field>
+        </field>
+    </record>
+
+</odoo>

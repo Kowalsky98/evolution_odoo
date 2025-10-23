@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Default WhatsApp template for Evolution API -->
+    <record id="whatsapp_template_default" model="mail.template">
+        <field name="name">WhatsApp Message (Evolution API)</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="subject">WhatsApp Message</field>
+        <field name="body_html"><![CDATA[
+            <p>Hello {{ object.name or 'there' }},</p>
+            <p>This is a WhatsApp message sent via Evolution API.</p>
+            <p>Best regards,<br/>{{ user.name }}</p>
+        ]]></field>
+        <field name="wa_template">True</field>
+        <field name="auto_delete">True</field>
+    </record>
+</odoo>

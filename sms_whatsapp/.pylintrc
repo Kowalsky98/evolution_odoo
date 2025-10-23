@@ -1,0 +1,5 @@
+[MASTER]
+init-hook='import sys; sys.path.append(".")'
+
+[MESSAGES CONTROL]
+disable=missing-docstring,too-few-public-methods,too-many-arguments,too-many-locals,too-many-branches,too-many-statements,unused-argument,import-error,no-member,no-name-in-module,protected-access,broad-exception-caught,import-outside-toplevel,cell-var-from-loop,too-many-positional-arguments,missing-final-newline,abstract-method,attribute-defined-outside-init,use-yield-from,assignment-from-no-return,inconsistent-return-statements,arguments-renamed,line-too-long,unused-variable,not-an-iterable,too-many-nested-blocks,no-else-raise,unused-import,trailing-newlines,pointless-statement

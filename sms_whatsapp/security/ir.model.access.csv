@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_iap_account_evolution,iap_account_evolution_user,sms_whatsapp.model_iap_account,base.group_user,1,0,0,0
+access_iap_account_evolution_system,iap_account_evolution_system,sms_whatsapp.model_iap_account,base.group_system,1,1,1,1
+access_whatsapp_compose_message,access.whatsapp.compose.message,sms_whatsapp.model_whatsapp_compose_message,base.group_user,1,1,1,0
+access_whatsapp_compose_message_portal,access.whatsapp.compose.message.portal,sms_whatsapp.model_whatsapp_compose_message,base.group_portal,1,1,1,0
+access_check_partner_mobile,check_partner_mobile_user,sms_whatsapp.model_check_partner_mobile,base.group_user,1,1,1,0

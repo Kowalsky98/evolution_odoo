@@ -1,0 +1,458 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* sms_whatsapp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-23 17:22+0000\n"
+"PO-Revision-Date: 2025-01-23 17:22+0000\n"
+"Last-Translator: Luis Becerra <https://github.com/Kowalsky98>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_iap_account__evolution_api_key
+msgid "Evolution Api Key"
+msgstr "Evolution API-Schlüssel"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_iap_account__evolution_instance_id
+msgid "Evolution Instance Id"
+msgstr "Evolution Instanz-ID"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_iap_account__evolution_api_url
+msgid "Evolution Api Url"
+msgstr "Evolution API-URL"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_discuss_channel__whatsapp_number
+msgid "Phone Number"
+msgstr "Telefonnummer"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_discuss_channel__whatsapp_channel_valid_until
+msgid "WhatsApp Partner Last Message Datetime"
+msgstr "WhatsApp Partner Letzte Nachricht Datum/Zeit"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_discuss_channel__whatsapp_partner_id
+msgid "WhatsApp Partner"
+msgstr "WhatsApp Partner"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_discuss_channel__whatsapp_mail_message_id
+msgid "Related message"
+msgstr "Verwandte Nachricht"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_discuss_channel__evolution_instance_id
+msgid "Evolution Instance ID"
+msgstr "Evolution Instanz-ID"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_message_type
+msgid "Message Type"
+msgstr "Nachrichtentyp"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_method
+msgid "Method"
+msgstr "Methode"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_status
+msgid "WhatsApp Status"
+msgstr "WhatsApp Status"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_response
+msgid "Response"
+msgstr "Antwort"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_data
+msgid "Data"
+msgstr "Daten"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_chat_id
+msgid "Chat ID"
+msgstr "Chat-ID"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_numbers
+msgid "WhatsApp Numbers"
+msgstr "WhatsApp Nummern"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__whatsapp_message_id
+msgid "Parent"
+msgstr "Übergeordnet"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__wa_message_ids
+msgid "Related WhatsApp Messages"
+msgstr "Verwandte WhatsApp Nachrichten"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_message__evolution_instance_id
+msgid "Evolution Instance ID"
+msgstr "Evolution Instanz-ID"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_template__wa_template
+msgid "WhatsApp Default"
+msgstr "WhatsApp Standard"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_mail_template__allowed_user_ids
+msgid "Users"
+msgstr "Benutzer"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_res_partner__whatsapp
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_res_partner__whatsapp_type
+msgid "WhatsApp Type"
+msgstr "WhatsApp Typ"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_res_partner__chat_id
+msgid "Chat ID"
+msgstr "Chat-ID"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_res_partner__whatsapp_verified
+msgid "WhatsApp Verified"
+msgstr "WhatsApp Verifiziert"
+
+#. module: sms_whatsapp
+#: model:ir.model.fields,field_description:sms_whatsapp.field_res_users_settings__is_discuss_sidebar_category_whatsapp_open
+msgid "Is category whatsapp open"
+msgstr "Ist WhatsApp-Kategorie geöffnet"
+
+#. module: sms_whatsapp
+#: model:ir.actions.act_window,name:sms_whatsapp.action_mail_message_whatsapp
+msgid "WhatsApp Logs"
+msgstr "WhatsApp Protokolle"
+
+#. module: sms_whatsapp
+#: model:ir.ui.menu,name:sms_whatsapp.menu_whatsapp_parent
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: sms_whatsapp
+#: model:ir.ui.menu,name:sms_whatsapp.menu_whatsapp_msg_log
+msgid "Logs"
+msgstr "Protokolle"
+
+#. module: sms_whatsapp
+#: model:ir.ui.menu,name:sms_whatsapp.menu_contacts_whatsapp
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#. module: sms_whatsapp
+#: model:ir.ui.menu,name:sms_whatsapp.whatsapp_post_menu
+msgid "Send Message"
+msgstr "Nachricht senden"
+
+#. module: sms_whatsapp
+#: model:ir.ui.menu,name:sms_whatsapp.whatsapp_get_menu
+msgid "Contacts/Groups"
+msgstr "Kontakte/Gruppen"
+
+#. module: sms_whatsapp
+#: model:ir.actions.act_window,name:sms_whatsapp.action_whatsapp_compose_message_post
+msgid "WhatsApp Message"
+msgstr "WhatsApp Nachricht"
+
+#. module: sms_whatsapp
+#: model:ir.actions.act_window,name:sms_whatsapp.action_whatsapp_compose_message_get
+msgid "Contacts/Groups"
+msgstr "Kontakte/Gruppen"
+
+#. module: sms_whatsapp
+#: model:ir.actions.act_window,name:sms_whatsapp.action_send_partner_mobile
+msgid "Send WhatsApp"
+msgstr "WhatsApp senden"
+
+#. module: sms_whatsapp
+#: model:ir.actions.act_window,name:sms_whatsapp.action_check_partner_mobile
+msgid "Check WhatsApp Mobile"
+msgstr "WhatsApp Mobile prüfen"
+
+#. module: sms_whatsapp
+#: model:ir.actions.act_window,name:sms_whatsapp.action_whatsapp_template
+msgid "WhatsApp Templates (Evolution API)"
+msgstr "WhatsApp Vorlagen (Evolution API)"
+
+#. module: sms_whatsapp
+#: model:ir.model,name:sms_whatsapp.model_whatsapp_compose_message
+msgid "WhatsApp Message (Evolution API)"
+msgstr "WhatsApp Nachricht (Evolution API)"
+
+#. module: sms_whatsapp
+#: model:ir.model,name:sms_whatsapp.model_check_partner_mobile
+msgid "Check Partner Mobile (Evolution API)"
+msgstr "Partner Mobile prüfen (Evolution API)"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "WhatsApp Message"
+msgstr "WhatsApp Nachricht"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "View Templates"
+msgstr "Vorlagen anzeigen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "No template available for this model"
+msgstr "Keine Vorlage für dieses Modell verfügbar"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "WhatsApp Evolution API Error: %s"
+msgstr "WhatsApp Evolution API Fehler: %s"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "No Evolution API account configured. Please configure Evolution API settings."
+msgstr "Kein Evolution API Konto konfiguriert. Bitte Evolution API Einstellungen konfigurieren."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "There is no partner unchecked WhatsApp mobile."
+msgstr "Es gibt keinen Partner mit ungeprüftem WhatsApp Mobile."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "Check WhatsApp Mobile"
+msgstr "WhatsApp Mobile prüfen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "This wizard will check all partner mobile for WhatsApp integration using Evolution API"
+msgstr "Dieser Assistent prüft alle Partner Mobile für WhatsApp Integration mit Evolution API"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "This wizard will send message to partner via WhatsApp using Evolution API"
+msgstr "Dieser Assistent sendet Nachricht an Partner über WhatsApp mit Evolution API"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "No WhatsApp number found for this contact."
+msgstr "Keine WhatsApp Nummer für diesen Kontakt gefunden."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "No Evolution API account configured."
+msgstr "Kein Evolution API Konto konfiguriert."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "Success"
+msgstr "Erfolg"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "WhatsApp number is valid and active."
+msgstr "WhatsApp Nummer ist gültig und aktiv."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "Warning"
+msgstr "Warnung"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "WhatsApp number is not valid or not active."
+msgstr "WhatsApp Nummer ist nicht gültig oder nicht aktiv."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/models/res_partner.py:0
+#, python-format
+msgid "Error checking WhatsApp number: %s"
+msgstr "Fehler beim Prüfen der WhatsApp Nummer: %s"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "Contacts or Groups will be added or updated on Partner"
+msgstr "Kontakte oder Gruppen werden zum Partner hinzugefügt oder aktualisiert"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "Recipients"
+msgstr "Empfänger"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "Add contacts to notify..."
+msgstr "Kontakte zum Benachrichtigen hinzufügen..."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "Attach a file"
+msgstr "Datei anhängen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "  Send WhatsApp"
+msgstr "  WhatsApp senden"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/whatsapp_message.py:0
+#, python-format
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "All selected partner mobile will be checked using Evolution API."
+msgstr "Alle ausgewählten Partner Mobile werden mit Evolution API geprüft."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "Check WhatsApp"
+msgstr "WhatsApp prüfen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/wizard/check_partner_mobile.py:0
+#, python-format
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/res_partner_view.xml:0
+#, python-format
+msgid "Send WhatsApp"
+msgstr "WhatsApp senden"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/res_partner_view.xml:0
+#, python-format
+msgid "Check WhatsApp"
+msgstr "WhatsApp prüfen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_message.xml:0
+#, python-format
+msgid "Pending"
+msgstr "Ausstehend"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_message.xml:0
+#, python-format
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_message.xml:0
+#, python-format
+msgid "Sent"
+msgstr "Gesendet"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_message.xml:0
+#, python-format
+msgid "Status"
+msgstr "Status"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "WhatsApp Templates (Evolution API)"
+msgstr "WhatsApp Vorlagen (Evolution API)"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "Content"
+msgstr "Inhalt"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "Subject (placeholders may be used here)"
+msgstr "Betreff (Platzhalter können hier verwendet werden)"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "Allowed Users"
+msgstr "Erlaubte Benutzer"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "WhatsApp Templates (Evolution API)"
+msgstr "WhatsApp Vorlagen (Evolution API)"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "WhatsApp Templates (Evolution API)"
+msgstr "WhatsApp Vorlagen (Evolution API)"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "WhatsApp Message (Evolution API)"
+msgstr "WhatsApp Nachricht (Evolution API)"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "Hello {{ object.name or 'there' }},"
+msgstr "Hallo {{ object.name or 'dort' }},"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "This is a WhatsApp message sent via Evolution API."
+msgstr "Dies ist eine WhatsApp Nachricht gesendet über Evolution API."
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "Best regards,<br/>{{ user.name }}"
+msgstr "Mit freundlichen Grüßen,<br/>{{ user.name }}"
+
+#. module: sms_whatsapp
+#: code:addons/sms_whatsapp/views/mail_template.xml:0
+#, python-format
+msgid "WhatsApp Message"
+msgstr "WhatsApp Nachricht"

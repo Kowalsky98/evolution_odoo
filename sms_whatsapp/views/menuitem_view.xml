@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_whatsapp_parent" name="WhatsApp"
+        parent="base.menu_custom" sequence="1" />
+
+    <menuitem id="menu_whatsapp_msg_log" name="Logs"
+        action="action_mail_message_whatsapp" parent="menu_whatsapp_parent"
+        sequence="2" />
+
+</odoo>
